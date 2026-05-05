@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**Ayjanmuradova/AyjanMuradova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 About Me:
 
-Here are some ideas to get you started:
+💡 Junior Web Developer with a background in Computer Engineering
+🌱 Currently learning modern web development & APIs in Sweden
+🎯 Focused on improving my skills in React, Next.js, and backend basics
+🌍 Based in Uppsala, open to junior developer opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack
+
+Frontend: HTML, CSS, JavaScript, TypeScript, React.js, Next.js, Tailwind CSS
+Backend (Basic): REST APIs, Node.js
+Tools: Git & GitHub, AI-assisted coding tools
